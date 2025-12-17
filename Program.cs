@@ -25,8 +25,6 @@ bool usant = false;
 Console.WriteLine(sant);
 Console.WriteLine(usant);
 
-// Oppgave 2
-
 
 // Oppgave 3
 
